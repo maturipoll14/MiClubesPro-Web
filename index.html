@@ -5,6 +5,63 @@
     <title>Mi Clubes Pro | Tu carrera, tus estadísticas</title>
     <meta name="description" content="Registrá tus partidos, estadísticas, logros y rendimiento en EA FC Clubes Pro.">
     <style>
+
+       /* ANIMACIONES */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+header {
+    animation: aparecer 0.7s ease both;
+}
+
+.hero .etiqueta {
+    animation: aparecer 0.8s ease both;
+}
+
+.hero h1 {
+    animation: aparecer 1s ease both;
+}
+
+.hero p {
+    animation: aparecer 1.2s ease both;
+}
+
+.hero a {
+    animation: aparecer 1.4s ease both;
+}
+
+/* EFECTOS EN BOTONES */
+a, button {
+    transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+a:hover, button:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.2);
+}
+
+/* EFECTOS EN TARJETAS */
+.card, .tarjeta, article {
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.card:hover, .tarjeta:hover, article:hover {
+    transform: translateY(-6px);
+}
+
+/* DESPLAZAMIENTO SUAVE */
+html {
+    scroll-behavior: smooth;
+}
+        
         * {
             margin: 0;
             padding: 0;
