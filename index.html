@@ -80,21 +80,27 @@
     }
 
     .boton {
-        display: inline-block;
-        background: #d9002d;
-        color: white;
-        padding: 17px 32px;
-        border-radius: 9px;
-        text-decoration: none;
-        font-weight: bold;
-        box-shadow: 0 8px 30px #d9002d44;
-        transition: .2s;
-    }
+    display: inline-block;
+    background: linear-gradient(135deg, #ff1744, #b80024);
+    color: white;
+    padding: 18px 36px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 900;
+    font-size: 15px;
+    letter-spacing: 1px;
+    box-shadow: 0 0 20px #d9002d66,
+                0 8px 30px #d9002d44;
+    border: 1px solid #ff526e;
+    transition: all 0.3s ease;
+}
 
-    .boton:hover {
-        background: #ff174b;
-        transform: translateY(-3px);
-    }
+.boton:hover {
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 0 30px #ff1744aa,
+                0 12px 35px #d9002d66;
+    filter: brightness(1.15);
+}
 
     .nota {
         margin-top: 15px;
