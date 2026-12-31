@@ -541,18 +541,76 @@ html {
     <div class="galeria-bloque">
         <h3>01. Inicio</h3>
         <p>Tu carrera, todo en un solo lugar.</p>
-        <div class="capturas-carrusel">
-            <div class="captura">
-                <img src="inicio-1.png" alt="Inicio 1">
+
+        <div class="visor-capturas" id="visor-inicio">
+            <button onclick="cambiarCaptura('inicio', -1)">❮</button>
+            <div class="captura-vertical">
+                <img src="inicio-1.png" id="imagen-inicio" alt="Inicio">
+                <span id="contador-inicio">1 / 3</span>
             </div>
-            <div class="captura">
-                <img src="inicio-2.png" alt="Inicio 2">
+            <button onclick="cambiarCaptura('inicio', 1)">❯</button>
+        </div>
+    </div>
+
+    <!-- EQUIPO -->
+    <div class="galeria-bloque">
+        <h3>02. Equipo</h3>
+        <p>Tu jugador y su identidad.</p>
+
+        <div class="visor-capturas" id="visor-equipo">
+            <button onclick="cambiarCaptura('equipo', -1)">❮</button>
+            <div class="captura-vertical">
+                <img src="equipo-1.png" id="imagen-equipo" alt="Equipo">
+                <span id="contador-equipo">1 / 2</span>
             </div>
-            <div class="captura">
-                <img src="inicio-3.png" alt="Inicio 3">
+            <button onclick="cambiarCaptura('equipo', 1)">❯</button>
+        </div>
+    </div>
+
+    <!-- ACTIVIDAD -->
+    <div class="galeria-bloque">
+        <h3>03. Actividad</h3>
+        <p>Seguí cada paso de tu carrera.</p>
+
+        <div class="visor-capturas">
+            <div class="captura-vertical">
+                <img src="actividad-1.png" alt="Actividad">
+                <span>1 / 1</span>
             </div>
         </div>
     </div>
+
+    <!-- REGISTRO -->
+    <div class="galeria-bloque">
+        <h3>04. Registro</h3>
+        <p>El historial de tus partidos.</p>
+
+        <div class="visor-capturas" id="visor-registro">
+            <button onclick="cambiarCaptura('registro', -1)">❮</button>
+            <div class="captura-vertical">
+                <img src="registro-1.png" id="imagen-registro" alt="Registro">
+                <span id="contador-registro">1 / 2</span>
+            </div>
+            <button onclick="cambiarCaptura('registro', 1)">❯</button>
+        </div>
+    </div>
+
+    <!-- ESTADISTICAS Y EVOLUCION -->
+    <div class="galeria-bloque">
+        <h3>05. Estadísticas y evolución</h3>
+        <p>Analizá tu rendimiento y progreso.</p>
+
+        <div class="visor-capturas" id="visor-estadisticas">
+            <button onclick="cambiarCaptura('estadisticas', -1)">❮</button>
+            <div class="captura-vertical">
+                <img src="estadisticas-1.png" id="imagen-estadisticas" alt="Estadísticas">
+                <span id="contador-estadisticas">1 / 2</span>
+            </div>
+            <button onclick="cambiarCaptura('estadisticas', 1)">❯</button>
+        </div>
+    </div>
+</section>
+
 
     <!-- EQUIPO -->
     <div class="galeria-bloque">
