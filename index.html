@@ -1126,13 +1126,20 @@ const preguntasRespuestas = [
 function cambiarRespuesta(indice) {
     const texto = document.getElementById("texto-pregunta-" + indice);
     const item = preguntasRespuestas[indice];
+    const cuadrante = texto.parentElement;
+
+    cuadrante.classList.remove("cambiando");
+    void cuadrante.offsetWidth;
+    cuadrante.classList.add("cambiando");
 
     if (texto.dataset.abierta === "true") {
         texto.textContent = item.pregunta;
         texto.dataset.abierta = "false";
+        cuadrante.classList.remove("respuesta-activa");
     } else {
         texto.textContent = item.respuesta;
         texto.dataset.abierta = "true";
+        cuadrante.classList.add("respuesta-activa");
     }
 }
 </script>
