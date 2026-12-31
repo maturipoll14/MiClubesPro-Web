@@ -801,5 +801,53 @@ html {
         © 2026 Mi Clubes Pro
     </p>
 
-</footer></body>
+</footer>
+
+<script>    
+// GALERIA DE CAPTURAS
+const capturasGaleria = {
+    inicio: [
+        "inicio-1.png",
+        "inicio-2.png",
+        "inicio-3.png"
+    ],
+    equipo: [
+        "equipo-1.png",
+        "equipo-2.png"
+    ],
+    registro: [
+        "registro-1.png",
+        "registro-2.png"
+    ],
+    estadisticas: [
+        "estadisticas-1.png",
+        "estadisticas-2.png"
+    ]
+};
+
+const indicesGaleria = {
+    inicio: 0,
+    equipo: 0,
+    registro: 0,
+    estadisticas: 0
+};
+
+function cambiarCaptura(seccion, direccion) {
+    const imagenes = capturasGaleria[seccion];
+
+    indicesGaleria[seccion] =
+        (indicesGaleria[seccion] + direccion + imagenes.length)
+        % imagenes.length;
+
+    const indice = indicesGaleria[seccion];
+
+    document.getElementById("imagen-" + seccion).src =
+        imagenes[indice];
+
+    document.getElementById("contador-" + seccion).textContent =
+        (indice + 1) + " / " + imagenes.length;
+}
+</script>
+
+</body>
 </html>
