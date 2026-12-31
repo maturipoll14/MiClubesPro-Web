@@ -730,6 +730,20 @@ html {
     }
 }
 
+        /* QUITAR RESALTADO AZUL AL TOCAR */
+.preguntas-titulo,
+.pregunta {
+    -webkit-tap-highlight-color: transparent;
+    outline: none;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.preguntas-titulo:focus,
+.pregunta:focus {
+    outline: none;
+}
+
 
         
 </style>
