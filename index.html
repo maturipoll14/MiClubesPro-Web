@@ -999,6 +999,62 @@ window.addEventListener("scroll", function() {
         flecha.style.display = "none";
     }
 });
+
+    // ABRIR Y CERRAR PREGUNTAS FRECUENTES
+function togglePreguntas() {
+    const lista = document.getElementById("lista-preguntas");
+    const flecha = document.getElementById("flecha-preguntas");
+
+    if (lista.style.display === "none") {
+        lista.style.display = "grid";
+        flecha.textContent = "↑";
+    } else {
+        lista.style.display = "none";
+        flecha.textContent = "↓";
+    }
+}
+
+// PREGUNTAS Y RESPUESTAS
+const preguntasRespuestas = [
+    {
+        pregunta: "¿Qué es Mi Clubes Pro?",
+        respuesta: "Es una aplicación creada para registrar y seguir tu carrera en Clubes Pro de EA SPORTS FC."
+    },
+    {
+        pregunta: "¿Para qué sirve la aplicación?",
+        respuesta: "Te permite registrar partidos, estadísticas, goles, asistencias, logros y la evolución de tu jugador."
+    },
+    {
+        pregunta: "¿En qué dispositivos funciona?",
+        respuesta: "Actualmente está disponible para dispositivos Android mediante un archivo APK."
+    },
+    {
+        pregunta: "¿Cómo se instala el APK?",
+        respuesta: "Descargá el APK desde nuestra página, abrí el archivo y seguí las indicaciones de Android para instalarlo."
+    },
+    {
+        pregunta: "¿Se necesita conexión a internet?",
+        respuesta: "No necesitás internet para registrar tu actividad habitual. Sí para descargar la aplicación y acceder a enlaces externos."
+    },
+    {
+        pregunta: "¿Se pueden perder los datos?",
+        respuesta: "Los datos se guardan localmente en el dispositivo. Si desinstalás la aplicación o borrás sus datos, podés perder tus registros."
+    }
+];
+
+// CAMBIAR PREGUNTA POR RESPUESTA
+function cambiarRespuesta(indice) {
+    const texto = document.getElementById("texto-pregunta-" + indice);
+    const item = preguntasRespuestas[indice];
+
+    if (texto.dataset.abierta === "true") {
+        texto.textContent = item.pregunta;
+        texto.dataset.abierta = "false";
+    } else {
+        texto.textContent = item.respuesta;
+        texto.dataset.abierta = "true";
+    }
+}
 </script>
 
     <button id="volver-arriba" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
