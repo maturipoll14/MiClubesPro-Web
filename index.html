@@ -835,6 +835,21 @@ function cambiarCaptura(seccion, direccion) {
     document.getElementById("contador-" + seccion).textContent =
         (indice + 1) + " / " + imagenes.length;
 }
+
+    // ABRIR IMAGEN EN GRANDE
+document.querySelectorAll(".captura-vertical img").forEach(imagen => {
+    imagen.style.cursor = "zoom-in";
+
+    imagen.addEventListener("click", function() {
+        document.getElementById("imagen-grande").src = this.src;
+        document.getElementById("visor-grande").style.display = "flex";
+    });
+});
+
+// CERRAR IMAGEN
+function cerrarImagen() {
+    document.getElementById("visor-grande").style.display = "none";
+}
 </script>
 
 </body>
