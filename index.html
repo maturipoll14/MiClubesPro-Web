@@ -869,6 +869,17 @@ document.querySelectorAll(".captura-vertical img").forEach(imagen => {
 function cerrarImagen() {
     document.getElementById("visor-grande").style.display = "none";
 }
+
+    // MOSTRAR FLECHA AL BAJAR
+window.addEventListener("scroll", function() {
+    const flecha = document.getElementById("volver-arriba");
+
+    if (window.scrollY > 300) {
+        flecha.style.display = "block";
+    } else {
+        flecha.style.display = "none";
+    }
+});
 </script>
 
     <button id="volver-arriba" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
