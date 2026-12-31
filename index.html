@@ -1077,13 +1077,20 @@ window.addEventListener("scroll", function() {
 function togglePreguntas() {
     const lista = document.getElementById("lista-preguntas");
     const flecha = document.getElementById("flecha-preguntas");
+    const titulo = document.querySelector(".preguntas-titulo");
 
     if (lista.style.display === "none") {
         lista.style.display = "grid";
-        flecha.textContent = "↑";
+        titulo.classList.add("abierto");
+        flecha.textContent = "↓";
+
+        lista.classList.remove("animar");
+        void lista.offsetWidth;
+        lista.classList.add("animar");
+
     } else {
         lista.style.display = "none";
-        flecha.textContent = "↓";
+        titulo.classList.remove("abierto");
     }
 }
 
