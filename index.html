@@ -580,6 +580,83 @@ html {
     user-select: none;
 }
 
+        /* PREGUNTAS FRECUENTES */
+#preguntas {
+    padding: 60px 20px;
+    background: #101010;
+    text-align: center;
+}
+
+.preguntas-titulo {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 22px;
+    background: #1c1c1c;
+    border: 2px solid #ff1744;
+    border-radius: 12px;
+    color: white;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    transition: 0.3s;
+}
+
+.preguntas-titulo:hover {
+    background: #292929;
+}
+
+.preguntas-titulo h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+#flecha-preguntas {
+    color: #ff1744;
+    font-size: 28px;
+    font-weight: 900;
+}
+
+#lista-preguntas {
+    max-width: 700px;
+    margin: 20px auto 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.pregunta {
+    min-height: 85px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #1c1c1c;
+    border: 1px solid #ff1744;
+    border-radius: 12px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.pregunta:hover {
+    background: #292929;
+    border-color: white;
+}
+
+.pregunta p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+    #lista-preguntas {
+        grid-template-columns: 1fr;
+    }
+}
+
 
         
 </style>
