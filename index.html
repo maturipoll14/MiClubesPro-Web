@@ -730,18 +730,26 @@ html {
     }
 }
 
-        /* QUITAR RESALTADO AZUL AL TOCAR */
+       /* ELIMINAR RESALTADO AZUL */
 .preguntas-titulo,
-.pregunta {
-    -webkit-tap-highlight-color: transparent;
-    outline: none;
+.pregunta,
+.preguntas-titulo *,
+.pregunta * {
+    -webkit-tap-highlight-color: transparent !important;
+    -webkit-touch-callout: none;
+    outline: none !important;
     user-select: none;
     -webkit-user-select: none;
 }
 
+.preguntas-titulo:active,
+.pregunta:active,
 .preguntas-titulo:focus,
-.pregunta:focus {
-    outline: none;
+.pregunta:focus,
+.preguntas-titulo:focus-visible,
+.pregunta:focus-visible {
+    outline: none !important;
+    box-shadow: none;
 }
 
 
