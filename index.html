@@ -356,6 +356,98 @@ html {
     text-align: center;
     background: #151515;
 }
+
+        
+/* GALERIA PROFESIONAL */
+#capturas {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.galeria-bloque {
+    max-width: 1100px;
+    margin: 65px auto;
+    padding: 30px 25px;
+    background: linear-gradient(145deg, #191919, #101010);
+    border: 1px solid #303030;
+    border-radius: 20px;
+    text-align: left;
+    box-shadow: 0 10px 35px #00000055;
+}
+
+.galeria-bloque h3 {
+    color: #ff1744;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.galeria-bloque > p {
+    color: #aaa;
+    margin-bottom: 25px;
+}
+
+.capturas-carrusel {
+    display: flex;
+    gap: 22px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding: 12px 5px 22px;
+}
+
+.capturas-carrusel::-webkit-scrollbar {
+    height: 7px;
+}
+
+.capturas-carrusel::-webkit-scrollbar-track {
+    background: #252525;
+    border-radius: 10px;
+}
+
+.capturas-carrusel::-webkit-scrollbar-thumb {
+    background: #ff1744;
+    border-radius: 10px;
+}
+
+.captura {
+    flex: 0 0 240px;
+    padding: 10px;
+    background: #080808;
+    border: 1px solid #383838;
+    border-radius: 16px;
+    scroll-snap-align: start;
+    transition: 0.3s ease;
+}
+
+.captura:hover {
+    transform: translateY(-6px);
+    border-color: #ff1744;
+    box-shadow: 0 0 22px #ff174455;
+}
+
+.captura img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* ADAPTACION PARA CELULARES */
+@media (max-width: 600px) {
+    .galeria-bloque {
+        padding: 22px 15px;
+        margin: 40px auto;
+    }
+
+    .galeria-bloque h3 {
+        font-size: 20px;
+    }
+
+    .captura {
+        flex-basis: 200px;
+    }
+}
+
         
 </style>
 
