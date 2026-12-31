@@ -751,6 +751,12 @@ html {
 
 </footer>
 
+    <!-- VISOR DE IMAGEN EN GRANDE -->
+<div id="visor-grande" class="visor-grande" onclick="cerrarImagen()">
+    <button class="cerrar-visor" onclick="event.stopPropagation(); cerrarImagen()">×</button>
+    <img id="imagen-grande" src="" alt="Captura ampliada">
+</div>
+
 <script>    
 // GALERIA DE CAPTURAS
 const capturasGaleria = {
